@@ -73,5 +73,5 @@ Em desenvolvimento ativo.
 
 ## Autor
 
-**Felipe Lopes** · Full-stack e fundador da [FML Tech](https://fmlsoftware.com.br)
+**Felipe Marcanth Lopes** · Engenheiro de Software Sênior na [FML Tech](https://fmlsoftware.com.br) · [LinkedIn](https://www.linkedin.com/in/felipemarcanthlopes/)
 Arquitetura de microsserviços, ferramentas do monorepo e agente de IA.
